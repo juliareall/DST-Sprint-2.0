@@ -13,7 +13,7 @@ All report content is in the directory:
 This report takes the following structure:
 - 1_Introduction:
   - 1_Introduction
-  - 1_Splitting_Data
+  - 1_Data_Preparation
   - 1_Data_Google_Drive
 - 2_MLP_Model.ipynb
 - 3_CNN_Model.ipynb
@@ -26,7 +26,7 @@ Our working is shown in our own directories,
 - Julia/4_BERT_Model.ipynb
 - Seb/1_Data_Preparation.ipynb & 2_MLP_All_Tests.ipynb
  
-Orhan wrote the CNN model analysis, Julia wrote the BERT model analysis, Seb wrote the Data Splitting section and MLP model analysis, and we wrote the introduction and wrap-up together after examination of the whole analysis.
+Orhan wrote the CNN model analysis, Julia wrote the BERT model analysis, Seb wrote the Data Preparation section and MLP model analysis, and we wrote the introduction and wrap-up together after examination of the whole analysis.
 
 ## Reflections
 
