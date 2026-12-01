@@ -17,7 +17,7 @@ This report takes the following structure:
   - 1_Data_Google_Drive
 - 2_MLP_Model.ipynb
 - 3_CNN_Model.ipynb
-- 4_BERT_Model.ipynb
+- 4_BERT_Model (1).ipynb
 - 5_Wrap_up.pdf
 
 ## Evidence
